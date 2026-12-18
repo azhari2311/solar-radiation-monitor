@@ -1,0 +1,5 @@
+# Konfigurasi & rahasia lokal — jangan diunggah
+config_lokal.php
+.env
+*.bak*
+node_modules/
